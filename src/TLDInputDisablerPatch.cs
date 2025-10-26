@@ -5,9 +5,9 @@ using UnityExplorer.UI;
 
 namespace UnityEplorer
 {
-    // Patch disabled - root cause fixed in UniverseLib (CursorUnlocker.cs)
-    // UniverseLib now only touches cursor when a UI is actually showing
-    /*
+    // This patch tells The Long Dark's game engine to allow the mouse pointer
+    // when UnityExplorer UI is open. Works in conjunction with UniverseLib's
+    // cursor management to prevent cursor flashing.
     [HarmonyLib.HarmonyPatch(typeof(InterfaceManager), "ShouldEnableMousePointer")]
     public class CursorPatch
     {
@@ -19,5 +19,4 @@ namespace UnityEplorer
             }
         }
     }
-    */
 }
