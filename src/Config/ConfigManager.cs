@@ -93,7 +93,7 @@ namespace UnityExplorer.Config
 
             Force_Unlock_Mouse = new("Force Unlock Mouse",
                 "Force the Cursor to be unlocked (visible) when the UnityExplorer menu is open.",
-                true);
+                false);
             Force_Unlock_Mouse.OnValueChanged += (bool value) => UniverseLib.Config.ConfigManager.Force_Unlock_Mouse = value;
 
             Force_Unlock_Toggle = new("Force Unlock Toggle Key",

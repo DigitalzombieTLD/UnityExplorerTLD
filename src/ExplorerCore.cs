@@ -20,7 +20,7 @@ namespace UnityExplorer
     public static class ExplorerCore
     {
         public const string NAME = "UnityExplorerTLD";
-        public const string VERSION = "1.0.0";
+        public const string VERSION = "1.1.1";
         public const string AUTHOR = "Digitalzombie";
         public const string GUID = "com.digitalzombie.unityexplorer";
 
